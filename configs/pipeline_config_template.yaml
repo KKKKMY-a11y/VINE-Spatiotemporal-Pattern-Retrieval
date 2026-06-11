@@ -1,0 +1,28 @@
+# This template documents path wiring for full-data experiments.
+# It is not used by run_demo.py and does not launch a large-scale run.
+
+datasets:
+  LUMPI:
+    root: ../data/LUMPI
+    label_dir: labels
+    notes: Replace with a local LUMPI root when reproducing full experiments.
+  MTID:
+    root: ../data/MTID
+    annotation_dir: annotations
+    notes: Replace with the local MTID path.
+  WILDTRACK:
+    root: ../data/WILDTRACK
+    calibration_dir: calibration
+    notes: Replace with the local WILDTRACK path.
+  TUMTraf:
+    root: ../data/TUMTraf
+    labels_dir: labels_point_clouds
+    notes: Replace with the local TUMTraf path.
+
+pipeline:
+  run_full_experiment_by_default: false
+  camera_config: configs/full_camera_config.yaml
+  normalized_output_dir: output/review_normalized_records
+  index_output_dir: output/review_rumi_index
+  query_pattern_path: configs/full_query_patterns.yaml
+

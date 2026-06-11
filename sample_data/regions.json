@@ -1,0 +1,22 @@
+{
+  "plane": {
+    "width": 800.0,
+    "height": 500.0,
+    "diagonal": 943.3981132056604
+  },
+  "regions": [
+    {"region_id": 0, "x_min": 0.0, "y_min": 0.0, "x_max": 200.0, "y_max": 166.67, "label": "r0", "reliability": 1.0},
+    {"region_id": 1, "x_min": 200.0, "y_min": 0.0, "x_max": 400.0, "y_max": 166.67, "label": "r1", "reliability": 1.0},
+    {"region_id": 2, "x_min": 400.0, "y_min": 0.0, "x_max": 600.0, "y_max": 166.67, "label": "r2", "reliability": 1.0},
+    {"region_id": 3, "x_min": 600.0, "y_min": 0.0, "x_max": 800.0, "y_max": 166.67, "label": "r3", "reliability": 1.0},
+    {"region_id": 4, "x_min": 0.0, "y_min": 166.67, "x_max": 200.0, "y_max": 333.34, "label": "r4", "reliability": 1.0},
+    {"region_id": 5, "x_min": 200.0, "y_min": 166.67, "x_max": 400.0, "y_max": 333.34, "label": "r5", "reliability": 1.0},
+    {"region_id": 6, "x_min": 400.0, "y_min": 166.67, "x_max": 600.0, "y_max": 333.34, "label": "r6", "reliability": 1.0},
+    {"region_id": 7, "x_min": 600.0, "y_min": 166.67, "x_max": 800.0, "y_max": 333.34, "label": "r7", "reliability": 1.0},
+    {"region_id": 8, "x_min": 0.0, "y_min": 333.34, "x_max": 200.0, "y_max": 500.0, "label": "r8", "reliability": 0.8},
+    {"region_id": 9, "x_min": 200.0, "y_min": 333.34, "x_max": 400.0, "y_max": 500.0, "label": "r9", "reliability": 0.8},
+    {"region_id": 10, "x_min": 400.0, "y_min": 333.34, "x_max": 600.0, "y_max": 500.0, "label": "r10", "reliability": 0.8},
+    {"region_id": 11, "x_min": 600.0, "y_min": 333.34, "x_max": 800.0, "y_max": 500.0, "label": "r11", "reliability": 0.8}
+  ]
+}
+

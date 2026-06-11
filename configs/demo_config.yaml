@@ -1,0 +1,27 @@
+sample_data_dir: ../sample_data
+camera_config: camera_config.json
+mode_skeleton: mode_skeleton.json
+raw_tracks: raw_tracks.json
+regions: regions.json
+query_patterns: query_patterns.json
+
+normalization:
+  homography_method: ransac
+  association_max_mean_distance: 18.0
+  association_min_overlap_frames: 8
+  association_min_direction_cosine: 0.70
+  residual_field:
+    cells: []
+
+index:
+  distance_bin_count: 8
+
+query:
+  primary_strategy: CostAware
+  compare_strategies:
+    - FixedFirst
+    - RandomPlan
+    - NoOrder
+    - CostAware
+    - ApproxOracle
+

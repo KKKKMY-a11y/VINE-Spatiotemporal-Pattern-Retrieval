@@ -1,0 +1,57 @@
+{
+  "queries": [
+    {
+      "query_id": "q_two_object_following",
+      "description": "A car followed by a truck-like vehicle in the same lane.",
+      "time_window": 8,
+      "top_k": 3,
+      "objects": [
+        {"id": "v0", "category": "car"},
+        {"id": "v1", "category": "truck"}
+      ],
+      "relations": [
+        {
+          "id": "r_car_to_truck",
+          "src": "v0",
+          "dst": "v1",
+          "distance_min": 70.0,
+          "distance_max": 125.0,
+          "angle_min_deg": -20.0,
+          "angle_max_deg": 20.0
+        }
+      ]
+    },
+    {
+      "query_id": "q_three_object_lane_and_pedestrian",
+      "description": "A car, a truck ahead, and a pedestrian to the lower-right of the car.",
+      "time_window": 8,
+      "top_k": 3,
+      "objects": [
+        {"id": "v0", "category": "car"},
+        {"id": "v1", "category": "truck"},
+        {"id": "v2", "category": "person"}
+      ],
+      "relations": [
+        {
+          "id": "r_car_to_person",
+          "src": "v0",
+          "dst": "v2",
+          "distance_min": 70.0,
+          "distance_max": 120.0,
+          "angle_min_deg": 45.0,
+          "angle_max_deg": 80.0
+        },
+        {
+          "id": "r_car_to_truck",
+          "src": "v0",
+          "dst": "v1",
+          "distance_min": 70.0,
+          "distance_max": 125.0,
+          "angle_min_deg": -20.0,
+          "angle_max_deg": 20.0
+        }
+      ]
+    }
+  ]
+}
+

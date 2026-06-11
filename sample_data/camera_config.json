@@ -1,0 +1,28 @@
+{
+  "reference_camera_id": "cam_ref",
+  "cameras": [
+    {
+      "camera_id": "cam_ref",
+      "width": 800,
+      "height": 500,
+      "is_reference": true,
+      "homography_to_reference": [
+        [1.0, 0.0, 0.0],
+        [0.0, 1.0, 0.0],
+        [0.0, 0.0, 1.0]
+      ]
+    },
+    {
+      "camera_id": "cam_oblique",
+      "width": 800,
+      "height": 500,
+      "is_reference": false,
+      "homography_to_reference": [
+        [1.0, 0.0, -35.0],
+        [0.0, 1.0, 20.0],
+        [0.0, 0.0, 1.0]
+      ]
+    }
+  ]
+}
+
